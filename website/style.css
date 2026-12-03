@@ -1,0 +1,202 @@
+/* ===== Warna & fon ikut brand/brand.md ===== */
+:root {
+  --plum: #4A2338;
+  --rose: #B76E79;
+  --blush: #F2D7D5;
+  --champagne: #D9B88F;
+  --ivory: #FBF7F4;
+  --charcoal: #2B2326;
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --sans: "Jost", system-ui, sans-serif;
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--sans);
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--charcoal);
+  background: var(--ivory);
+}
+
+img { display: block; max-width: 100%; height: auto; }
+
+a { color: var(--rose); }
+
+.container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+.narrow { max-width: 720px; }
+.center { text-align: center; }
+
+h1, h2, h3 { font-family: var(--serif); color: var(--plum); font-weight: 600; line-height: 1.15; }
+h1 { font-size: clamp(2.6rem, 8vw, 4.2rem); }
+h2 { font-size: clamp(2rem, 5.5vw, 2.8rem); margin-bottom: 2rem; }
+h3 { font-size: 1.5rem; margin-bottom: .4rem; }
+em { font-style: italic; color: var(--rose); }
+
+.eyebrow {
+  font-size: .8rem;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--rose);
+  margin-bottom: .6rem;
+  font-weight: 500;
+}
+
+/* ===== Butang ===== */
+.btn {
+  display: inline-block;
+  background: var(--plum);
+  color: #fff;
+  text-decoration: none;
+  padding: .9rem 1.6rem;
+  border-radius: 999px;
+  font-weight: 500;
+  border: 1.5px solid var(--plum);
+  transition: background .2s, color .2s;
+}
+.btn:hover { background: var(--rose); border-color: var(--rose); }
+.btn-outline { background: transparent; color: var(--plum); }
+.btn-outline:hover { color: #fff; }
+.btn-small { padding: .5rem 1.1rem; font-size: .9rem; }
+.btn-light { background: var(--ivory); color: var(--plum); border-color: var(--ivory); }
+.btn-light:hover { background: var(--blush); border-color: var(--blush); color: var(--plum); }
+
+/* ===== Header ===== */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(251, 247, 244, .92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(217, 184, 143, .4);
+}
+.header-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 1rem; }
+.logo { font-family: var(--serif); font-size: 1.6rem; font-weight: 600; color: var(--plum); text-decoration: none; }
+.logo span { font-style: italic; font-weight: 500; color: var(--rose); font-size: 1.1rem; }
+.nav { display: none; gap: 1.8rem; }
+.nav a { color: var(--charcoal); text-decoration: none; font-size: .95rem; }
+.nav a:hover { color: var(--rose); }
+
+/* ===== Hero ===== */
+.hero { padding: 2.5rem 0 3.5rem; }
+.hero-inner { display: grid; gap: 2rem; }
+.lead { font-size: 1.08rem; margin: 1.2rem 0 1.8rem; max-width: 34rem; }
+.hero-buttons { display: flex; flex-wrap: wrap; gap: .8rem; }
+.hero-image img {
+  border-radius: 200px 200px var(--radius) var(--radius); /* bentuk gerbang */
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  width: 100%;
+  border: 6px solid #fff;
+  box-shadow: 0 20px 50px rgba(74, 35, 56, .15);
+}
+
+/* ===== Kenapa Ayu ===== */
+.why { background: var(--plum); color: var(--ivory); padding: 2.5rem 0; }
+.why-grid { display: grid; gap: 1.6rem; }
+.why h3 { color: var(--champagne); font-size: 1.35rem; }
+.why p { opacity: .9; font-size: .95rem; }
+
+/* ===== Section umum ===== */
+.section { padding: 4rem 0; }
+.section-blush { background: var(--blush); }
+
+/* ===== Pakej ===== */
+.packages { display: grid; gap: 1.5rem; }
+.card {
+  position: relative;
+  background: #fff;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(74, 35, 56, .08);
+  display: flex;
+  flex-direction: column;
+}
+.card img { aspect-ratio: 4 / 3; object-fit: cover; object-position: top; width: 100%; }
+.card-body { padding: 1.4rem; display: flex; flex-direction: column; flex: 1; }
+.card-body ul { list-style: none; margin: 1rem 0; }
+.card-body li { padding-left: 1.3rem; position: relative; margin-bottom: .3rem; font-size: .95rem; }
+.card-body li::before { content: "✦"; position: absolute; left: 0; color: var(--champagne); }
+.price { margin-top: auto; font-family: var(--serif); font-size: 1.5rem; font-weight: 600; color: var(--plum); }
+.card-featured { outline: 2px solid var(--champagne); }
+.badge {
+  position: absolute; top: 12px; left: 12px;
+  background: var(--rose); color: #fff;
+  font-size: .75rem; padding: .3rem .8rem; border-radius: 999px; letter-spacing: .05em;
+}
+.note { margin-top: 1.5rem; font-size: .9rem; opacity: .75; }
+
+/* ===== Galeri ===== */
+.gallery { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+.gallery figure { position: relative; border-radius: var(--radius); overflow: hidden; }
+.gallery img { aspect-ratio: 4 / 5; object-fit: cover; width: 100%; transition: transform .4s; }
+.gallery figure:hover img { transform: scale(1.04); }
+.gallery figcaption {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  padding: 1.5rem .8rem .7rem;
+  background: linear-gradient(transparent, rgba(43, 35, 38, .7));
+  color: #fff; font-family: var(--serif); font-size: 1.15rem;
+}
+
+/* ===== Langkah ===== */
+.steps { list-style: none; display: grid; gap: 1.5rem; }
+.steps li { text-align: center; padding: 1.5rem; }
+.step-num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 52px; height: 52px; border-radius: 50%;
+  border: 1.5px solid var(--champagne);
+  font-family: var(--serif); font-size: 1.5rem; color: var(--plum);
+  margin-bottom: .8rem;
+}
+
+/* ===== Testimoni ===== */
+.testimonials { display: grid; gap: 1.2rem; }
+blockquote { background: var(--ivory); padding: 1.6rem; border-radius: var(--radius); border-left: 3px solid var(--rose); }
+blockquote p { font-family: var(--serif); font-size: 1.25rem; font-style: italic; color: var(--plum); line-height: 1.4; }
+cite { display: block; margin-top: .8rem; font-style: normal; font-size: .85rem; color: var(--rose); }
+
+/* ===== FAQ ===== */
+details { border-bottom: 1px solid rgba(217, 184, 143, .6); padding: 1.1rem 0; }
+summary { cursor: pointer; font-weight: 500; color: var(--plum); list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; font-size: 1.4rem; line-height: 1; color: var(--rose); }
+details[open] summary::after { content: "–"; }
+details p { margin-top: .7rem; font-size: .95rem; }
+
+/* ===== CTA & footer ===== */
+.cta { background: var(--plum); color: var(--ivory); padding: 4rem 0; }
+.cta h2 { color: var(--ivory); margin-bottom: .8rem; }
+.cta p { margin-bottom: 1.8rem; opacity: .9; }
+.footer { background: var(--charcoal); color: var(--blush); padding: 2.5rem 0 6rem; font-size: .9rem; }
+.footer-inner { display: grid; gap: .4rem; text-align: center; }
+.footer .logo { color: var(--ivory); }
+.footer a { color: var(--champagne); }
+.small { opacity: .6; font-size: .8rem; margin-top: .6rem; }
+
+/* ===== Butang WhatsApp terapung (telefon sahaja) ===== */
+.wa-float {
+  position: fixed; bottom: 16px; left: 16px; right: 16px; z-index: 20;
+  background: #25D366; color: #fff; text-align: center; text-decoration: none;
+  padding: .95rem; border-radius: 999px; font-weight: 500;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .2);
+}
+
+/* ===== Tablet & desktop ===== */
+@media (min-width: 700px) {
+  .why-grid, .steps, .testimonials { grid-template-columns: repeat(3, 1fr); }
+  .packages { grid-template-columns: repeat(2, 1fr); }
+  .gallery { grid-template-columns: repeat(4, 1fr); }
+}
+
+@media (min-width: 960px) {
+  .nav { display: flex; }
+  .hero { padding: 4rem 0 5rem; }
+  .hero-inner { grid-template-columns: 1.1fr .9fr; align-items: center; gap: 4rem; }
+  .packages { grid-template-columns: repeat(4, 1fr); }
+  .wa-float { display: none; }
+  .footer { padding-bottom: 2.5rem; }
+}
